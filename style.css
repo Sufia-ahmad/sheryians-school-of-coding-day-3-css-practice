@@ -1,0 +1,135 @@
+/*h1{
+    color: red;
+    background-color: aqua;
+}
+
+h2{
+    color:blue;
+    background-color: antiquewhite;
+}*/
+  
+/*@font-face {
+    font-family: horrer;
+    src: url(./Storm\ Gust.ttf);
+}*/
+
+/*@font-face {
+    font-family: zeniaaaaa;
+    src: url(./NCLGasdrifo-Demo.otf);
+}
+
+@font-face {  /* site par se link copy karna hai right click kark inspect pe ja k application pe ja k network me ja k double click then  name pe double click kark copy karna hai*/
+ /*   font-family: Tanzia;
+    src: url(https://fonts.gstatic.com/s/ibmplexserif/v20/jizAREVNn1dOx-zrZ2X3pZvkTi3s-CI0q1s.woff2)
+}
+@font-face {
+    font-family: seema;
+    src: url(https://fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsH8ag.woff2)
+}
+
+/*@font-face {
+    font-family: sufiaaaa;
+    src: url(./Shooting\ Star.ttf);
+}*/
+/*Bioler plate of css*/
+
+ /* *{
+    margin:0;
+    padding: 0 ;
+    box-sizing: border-box;
+
+}
+
+html,body {
+    height: 100%;
+    width: 100%;
+}
+
+/*h1 {
+    color: pink;
+    background-color: green;
+    font-size: 50px;
+    font-family:fantasy;
+    font-weight: 900;
+    font-style: italic;
+    text-align: center;
+    text-transform: capitalize;
+    /* text-transform: uppercase;
+    text-transform: lowercase;
+
+
+}*/
+
+/*h1{
+    background-color: rgb(26, 26, 190);
+    font-size: 50px;
+    /* font-family: horrer;*/
+    /*font-family: zeniaaaaa;*/
+    /*font-family: sufiaaaa;*/
+    /* font-family: Tanzia;*/
+    /*font-family: seema;
+
+    font-weight: 100;
+    font-style: italic;
+    text-align: center;
+    text-transform: uppercase;
+}*/
+
+
+
+
+
+
+
+@font-face {
+    font-family: horrer;
+    src: url(./Storm\ Gust.ttf);
+}
+
+
+ *{
+    margin:0;
+    padding: 0 ;
+    box-sizing: border-box;
+
+}
+
+html,body {
+    height: 100%;
+    width: 100%;
+}
+/*div{
+    color: rgb(184, 16, 35);
+}
+*/
+
+/*div{
+    height:200px;
+    width: 200px;
+    background: linear-gradient(red,yellow, purple);*/
+   /* background:linear-gradient(to left, orange, white, green)*/
+  /* background:linear-gradient(to right, orange, white, green)
+  /* background:linear-gradient(to top, orange, white, green)
+   background:linear-gradient(to bottom, orange, white, green)
+   background:linear-gradient(to right bottom, orange, white, green)
+   background:linear-gradient(170deg, orange, white, green)
+   background:radial-gradient(orange, white, green)
+   background:conic-gradient(orange, white, green)
+   background-image: url(https://plus.unsplash.com/premium_photo-1734545294150-3d6c417c5cfb?q=80&w=871&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+   background-size: contain;
+
+}*/
+div{
+    height:200%;
+    width:200%;
+    background-color: rgb(12, 168, 71);
+    background-image: url(https://images.unsplash.com/photo-1770941633927-b7a15557e0e1?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: 0,50%;
+}
+h1{
+    font-size: 30px;
+    text-align: center;
+    font-family: horrer;
+    color:magenta;
+}
